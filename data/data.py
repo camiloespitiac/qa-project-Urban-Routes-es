@@ -1,0 +1,6 @@
+urban_routes_url = 'https://cnt-905468c3-2c04-4a3f-b58a-d6b683e9cab9.containerhub.tripleten-services.com?lng=es'
+address_from = 'East 2nd Street, 601'
+address_to = '1300 1st St'
+phone_number = '+1 123 123 12 12'
+card_number, card_code = '1234 5678 9100', '111'
+message_for_driver = 'Muéstrame el camino'
